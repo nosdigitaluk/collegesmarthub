@@ -1,0 +1,19 @@
+# Antigravity IDE - AI Indexing Exclusion
+node_modules/
+vendor/
+
+# Build outputs
+public/css/style.css
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# Database (ignore exports, but keep the schema for context)
+*.sql
+!scheme.sql
+
+# System & IDE
+.idea/
+.vscode/
+.git/

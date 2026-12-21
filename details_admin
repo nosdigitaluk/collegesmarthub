@@ -1,0 +1,24 @@
+admin@center.ge
+admin123
+
+admin123456
+
+user db namecheap
+,l(9iX-~~c#nmpQ#
+
+
+utf8
+-- 1. მონაცემთა ბაზის კოდირების შეცვლა
+ALTER DATABASE `shopexdk_smarthub_db` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+-- 2. თითოეული ცხრილის კონვერტაცია (ეს არსებულ სვეტებსაც გაასწორებს)
+ALTER TABLE `users` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE `teachers` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE `groups` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE `students` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE `attendance` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+ALTER TABLE `payments` CONVERT TO CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+
+1
+smarthub_mnostech_user
+cV!=1B5[X()=aoem

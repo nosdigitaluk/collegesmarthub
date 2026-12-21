@@ -1,0 +1,13 @@
+# Dependencies
+/node_modules
+/vendor
+
+# Build outputs
+/public/css/style.css
+
+# IDE and System files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.log
